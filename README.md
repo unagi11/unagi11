@@ -1,5 +1,5 @@
 ### Eiguk Jang
-- 😄 profile : [portfolio](https://drive.google.com/file/d/1jHP4YF8nb5rEPQRCAN6zMv6SIRw61ttU/view), [resume](https://drive.google.com/file/d/1pLoQUfT9JVm2BLbryrDgG0vXru-fj7qm/view)
+- 😄 profile : [portfolio](https://drive.google.com/file/d/1jHP4YF8nb5rEPQRCAN6zMv6SIRw61ttU/view)
 - 📫 tech blog : https://unagi11.tistory.com/
 - 💬 contact : wkddj777@gmail.com, unagi11@naver.com
 
